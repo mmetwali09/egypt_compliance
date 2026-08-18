@@ -1,0 +1,33 @@
+[tool.black]
+line-length = 120
+
+[tool.pytest.ini_options]
+addopts = "-p no:warnings -vvs --sites-path=/workspace/development/frappe-bench-16/sites"
+
+[project]
+name = "egypt_compliance"
+version = "16.1.169"
+dependencies = ["pydantic>=2.0.0"]
+
+[project.optional-dependencies]
+dev = ["pytest_frappe"]
+
+[tool.bench.frappe-dependencies]
+frappe = ">=16.0.0,<17.0.0-dev"
+
+[tool.ruff]
+select = [
+    "E",  # pycodestyle errors
+    "W",  # pycodestyle warnings
+    "F",  # pyflakes
+    "I",  # isort
+    "C",  # flake8-comprehensions
+    "B",  # flake8-bugbear
+#    "T201",
+    "T203",
+]
+ignore = [
+    "E501",  # line too long, handled by black
+    "B008",  # do not perform function calls in argument defaults
+    "C901",  # too complex
+]

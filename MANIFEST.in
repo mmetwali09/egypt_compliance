@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include egypt_compliance *.css
+recursive-include egypt_compliance *.csv
+recursive-include egypt_compliance *.html
+recursive-include egypt_compliance *.ico
+recursive-include egypt_compliance *.js
+recursive-include egypt_compliance *.json
+recursive-include egypt_compliance *.md
+recursive-include egypt_compliance *.png
+recursive-include egypt_compliance *.py
+recursive-include egypt_compliance *.svg
+recursive-include egypt_compliance *.txt
+recursive-exclude egypt_compliance *.pyc
